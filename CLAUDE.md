@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository state
 
-This repository has no build system, linter, or tests. `PR_F0011_INUSE_CLEAR.sql` is an Oracle 19c PL/SQL install script for JDE batch header (F0011) cleanup; it has not been compiled against a database. Its requirements are in the `.txt` file and its manual is the Word document ending in `프로시져.docx`, which embeds the full SQL source, so update both together. The directory also holds two images of a personal name seal (도장), which `.gitignore` excludes. Update this file when a toolchain is added.
+This repository has no build system, linter, or tests. `PR_F0011_INUSE_CLEAR.sql` is an Oracle 19c PL/SQL install script for JDE batch header (F0011) cleanup; it has not been compiled against a database. `PR_F0011_INUSE_CLEAR_NoPrint.sql` creates `PR_F0011_INUSE_CLEAR_NOPRINT`, a copy with the same processing rules but no DBMS_OUTPUT and no preview mode; keep the two in step when the rules change. Their requirements are in the `.txt` file and their manuals are the Word documents ending in `프로시져.docx` and `프로시져_NoPrint.docx`, which embed the full SQL source, so update each script and its document together. The directory also holds two images of a personal name seal (도장), which `.gitignore` excludes. Update this file when a toolchain is added.
 
 ## Image assets
 
